@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+.expenses.json
+.expense_budgets.json
